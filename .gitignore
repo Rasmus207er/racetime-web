@@ -1,0 +1,32 @@
+# --- Godot 4 ---
+godot/.godot/
+godot/android/build/
+*.translation
+*.import
+
+# --- Exports & Binärdateien ---
+exports/
+*.apk
+*.aab
+*.pck
+*.x86_64
+*.arm64
+
+# --- Supabase & lokale Secrets ---
+backend/supabase/.temp/
+backend/supabase/functions/.env
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.pem
+*.key
+
+# --- OS & Editor ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
